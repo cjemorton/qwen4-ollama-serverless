@@ -16,5 +16,6 @@ ENV OLLAMA_HOST=0.0.0.0 \
     OLLAMA_MODEL=qwen4 \
     PYTHONUNBUFFERED=1
 
-# Start handler (launches ollama serve + model pull in background)
+# Clear base image ENTRYPOINT so our CMD runs directly
+ENTRYPOINT []
 CMD ["python3", "-u", "/handler.py"]
